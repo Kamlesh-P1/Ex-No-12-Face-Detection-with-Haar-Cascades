@@ -2,6 +2,7 @@
 # Name : KAMLESH P
 # Reg No : 212225240067
 
+
 ## Aim
 
 To write a Python program using OpenCV to perform the following image manipulations:
